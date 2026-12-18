@@ -49,7 +49,8 @@ My resume is linked [here](/assets/pdf/cv.pdf).
     </div>
     <div class="column" style="display: inline-block; vertical-align: top; width: 70%; margin-left: 3%">
         <p style="display: inline-block; vertical-align: top; font-size: 16px; margin-bottom: 0;"><a href="https://arxiv.org/abs/2610.19005" style="text-decoration: none; color: inherit;"><b>CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat</b></a></p>
-        <p style="display: inline-block; vertical-align: top; font-size: 14px; margin-top: 0; margin-bottom: 10px;">
+        <div class="publication-meta">
+        <p class="publication-authors">
                 <span style="color: gray;">B. Liu<sup>*</sup></span>,
                 <span style="color: gray;">J. Tu<sup>*</sup></span>,
                 <span style="color: gray;">Y. Pan<sup>*</sup></span>,
@@ -58,6 +59,8 @@ My resume is linked [here](/assets/pdf/cv.pdf).
                 <span style="color: gray;">H. Li</span>,
                 <span style="color: gray;">et al.</span>
         </p>
+        <p class="publication-venue"><b>(ICLR 2027)</b></p>
+        </div>
         <br>
         <p style="display: inline-block; vertical-align: top; font-size: 16px; margin-top: 10px;">
              <a href="https://arxiv.org/abs/2610.19005" style="text-decoration: none; color: blue;">[Paper]</a>
